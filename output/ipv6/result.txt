@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-11-28 12:09:26,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-11-30 11:36:34,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
@@ -2811,6 +2811,7 @@ NewTV动作电影,http://ott.mobaibox.com/PLTV/3/224/3221227606/index.m3u8
 无线星河,http://php.jdshipin.com/PLTV/iptv.php?id=xinghe
 无线星河,https://cdn6.101.qzz.io/163189/tvbxh
 无线星河,https://cdn6.163189.xyz/163189/tvbxh
+无线星河,http://r.jdshipin.com/sXuuD
 星空卫视,https://stream1.freetv.fun/xing-kong-wei-shi-12.m3u8
 星空卫视,https://stream1.freetv.fun/xing-kong-wei-shi-4.ctv
 星空卫视,https://stream1.freetv.fun/xing-kong-wei-shi-11.m3u8
